@@ -126,7 +126,6 @@ Leading a 3-engineer team to deliver a two-sided marketplace end to end: a provi
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=AbdulRehmanRN&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulRehmanRN&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">

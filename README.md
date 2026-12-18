@@ -151,6 +151,7 @@ Leading a 3-engineer team to deliver a two-sided marketplace end to end: a provi
 I'm open to remote roles and collaborations on mobile apps, real-time products, and AI-powered features.
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdulrehmanarain063@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulrehman-reactnative/)
 
 ---
 
